@@ -96,7 +96,7 @@ export default function BlogPage() {
               <p className="mb-4 text-sm font-semibold tracking-widest text-rose-400 uppercase">
                 Аналитика и разборы
               </p>
-              <h1 className="text-4xl font-bold tracking-tight text-white">
+              <h1 className="text-4xl font-bold tracking-tight sm:text-display-sm sm:font-semibold lg:text-display text-white">
                 Блог
               </h1>
               <p className="mt-6 text-lg text-slate-300">

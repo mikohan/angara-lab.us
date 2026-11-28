@@ -24,7 +24,7 @@ export default function CareersPage() {
               <p className="mb-4 text-sm font-semibold tracking-widest text-btn-color uppercase">
                 We are hiring
               </p>
-              <h1 className="text-4xl font-bold tracking-tight">
+              <h1 className="text-4xl font-bold tracking-tight sm:text-display-sm sm:font-semibold lg:text-display">
                 Open Positions
               </h1>
               <p className="mt-6 text-lg text-muted-foreground">

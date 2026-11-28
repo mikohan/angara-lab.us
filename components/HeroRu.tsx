@@ -30,7 +30,7 @@ export default function HeroRu() {
           {/* Header and subheader box */}
           <div className="mt-4 flex flex-col gap-8">
             <div className="min-h-[120px] md:min-h-[160px]">
-              <h1 className="text-2xl font-bold tracking-normal text-foreground md:text-4xl">
+              <h1 className="text-4xl font-bold tracking-tight sm:text-display-sm sm:font-semibold lg:text-display text-foreground">
                 Удалённая работа в маркетинге реальных бизнесов в США.
               </h1>
             </div>

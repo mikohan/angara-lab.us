@@ -61,6 +61,12 @@
   /* Type scale: base 16, steps of 2, two heading sizes. Line heights on a 4px grid. */
   --text-4xl: 2.5rem;
   --text-4xl--line-height: 3rem;
+
+  /* Hero only: 56/64 tablet, 72/80 desktop */
+  --text-display-sm: 3.5rem;
+  --text-display-sm--line-height: 4rem;
+  --text-display: 4.5rem;
+  --text-display--line-height: 5rem;
 }
 
 :root {

@@ -22,7 +22,7 @@ export default function ContactPage() {
             <p className="mb-4 text-sm font-semibold tracking-widest text-btn-color uppercase">
               Связь
             </p>
-            <h1 className="text-4xl font-bold tracking-tight">
+            <h1 className="text-4xl font-bold tracking-tight sm:text-display-sm sm:font-semibold lg:text-display">
               Давайте обсудим
             </h1>
             <p className="mt-6 text-lg text-muted-foreground">
