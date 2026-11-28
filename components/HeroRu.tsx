@@ -31,7 +31,7 @@ export default function HeroRu() {
           <div className="mt-4 flex flex-col gap-8">
             <div className="min-h-[120px] md:min-h-[160px]">
               <h1 className="text-4xl font-bold tracking-tight sm:text-display-sm sm:font-semibold lg:text-display text-foreground">
-                Удалённый маркетинг в США
+                Маркетинг для бизнеса в США. Удалённо.
               </h1>
             </div>
             <p className="text-lg tracking-tight text-muted-foreground">
