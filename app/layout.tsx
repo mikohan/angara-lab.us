@@ -1,6 +1,6 @@
 import { Metadata } from "next"
 import LenisProvider from "@/lib/LenisProvider"
-import { onest } from "./fonts" // Update this path if you moved layout.tsx
+import { manrope, unbounded } from "./fonts" // Update this path if you moved layout.tsx
 import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
 import ScrollToTop from "@/components/ScrollToTop"
@@ -51,7 +51,7 @@ export default function RootLayout({
     <html
       lang="ru"
       suppressHydrationWarning
-      className={onest.variable}
+      className={`${manrope.variable} ${unbounded.variable}`}
     >
       <GoogleTagManager gtmId="GTM-KSG58TR5" />
       <body>

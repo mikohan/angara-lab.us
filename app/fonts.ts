@@ -1,11 +1,18 @@
 // app/fonts.ts
-import { Onest } from "next/font/google"
+import { Manrope, Unbounded } from "next/font/google"
 
-// Onest: one family for Russian and English. Blauer Nue has no Cyrillic glyphs,
-// so Russian text was falling back to a system font.
-export const onest = Onest({
+// Both cover Latin + Cyrillic.
+// Unbounded: wide display face for h1/h2. Manrope: everything else.
+export const unbounded = Unbounded({
+  subsets: ["latin", "cyrillic"],
+  weight: ["500", "600", "700"],
+  variable: "--font-unbounded",
+  display: "swap",
+})
+
+export const manrope = Manrope({
   subsets: ["latin", "cyrillic"],
   weight: ["400", "500", "600", "700"],
-  variable: "--font-onest",
+  variable: "--font-manrope",
   display: "swap",
 })

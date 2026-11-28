@@ -62,15 +62,16 @@
   --text-4xl: 2.5rem;
   --text-4xl--line-height: 3rem;
 
-  /* Hero only: 56/64 tablet, 72/80 desktop */
-  --text-display-sm: 3.5rem;
-  --text-display-sm--line-height: 4rem;
-  --text-display: 4.5rem;
-  --text-display--line-height: 5rem;
+  /* Hero only: 48/56 tablet, 64/72 desktop */
+  --text-display-sm: 3rem;
+  --text-display-sm--line-height: 3.5rem;
+  --text-display: 4rem;
+  --text-display--line-height: 4.5rem;
 }
 
 :root {
-  --font-sans: var(--font-onest);
+  --font-sans: var(--font-manrope);
+  --font-display: var(--font-unbounded);
   --background: hsl(228 85% 97%);
   --foreground: hsl(210 40% 2%);
   --card: hsl(0 0% 91%);
@@ -177,6 +178,10 @@
   }
   html {
     @apply font-sans;
+  }
+  h1,
+  h2 {
+    font-family: var(--font-display);
   }
 
   .heading-h2 {
