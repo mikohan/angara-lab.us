@@ -4,7 +4,7 @@ import { vacancies } from "@/data/vacancies"
 
 export default function CareersPage() {
   const featured = vacancies.find((v) => v.featured)
-  const others = vacancies.filter((v) => !v.featured)
+  const others = vacancies.filter((v) => v !== featured)
   const salary = "По результатам собеседования"
 
   return (
