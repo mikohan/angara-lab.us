@@ -20,7 +20,7 @@ export default function ScrollToTop() {
 
   return (
     <button
-      className="fixed right-8 bottom-8 z-50 cursor-pointer rounded-full bg-foreground px-8 py-4 text-background"
+      className="fixed right-8 bottom-8 z-50 cursor-pointer rounded-full bg-foreground text-background h-12 px-8 inline-flex items-center"
       onClick={handleClick}
     >
       ↑ Top

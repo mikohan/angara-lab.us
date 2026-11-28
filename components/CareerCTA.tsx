@@ -72,22 +72,22 @@ export function CareerCTA({ className = "" }: CareersCTAProps) {
           {/* Content Side */}
           <div className="relative flex flex-col justify-center px-6 py-10 sm:px-12 sm:py-16 lg:px-16">
             <motion.div variants={itemVariants} className="mb-4">
-              <span className="inline-flex items-center gap-1.5 rounded-full border border-btn-color/20 bg-btn-color/10 px-3.5 py-1 text-xs font-bold tracking-widest text-btn-color uppercase">
-                <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-btn-color" />
+              <span className="inline-flex items-center gap-2 rounded-full border border-btn-color/20 bg-btn-color/10 text-sm font-bold tracking-widest text-btn-color uppercase h-8 px-4">
+                <span className="h-2 w-2 animate-pulse rounded-full bg-btn-color" />
                 08 — Призыв к действию
               </span>
             </motion.div>
 
             <motion.h2
               variants={itemVariants}
-              className="text-3xl leading-[1.15] font-extrabold tracking-tight text-foreground sm:text-4xl lg:text-[2.5rem]"
+              className="text-2xl font-bold tracking-tight text-foreground sm:text-4xl"
             >
               Готов работать в системе, которая растёт?
             </motion.h2>
 
             <motion.div
               variants={itemVariants}
-              className="mt-5 space-y-4 text-base leading-relaxed font-normal text-muted-foreground"
+              className="mt-6 space-y-4 text-base font-normal text-muted-foreground"
             >
               <p>
                 Если тебе близок структурный подход, ясные задачи и работа,
@@ -103,13 +103,13 @@ export function CareerCTA({ className = "" }: CareersCTAProps) {
 
             <motion.div
               variants={itemVariants}
-              className="mt-8 flex flex-col items-stretch gap-3.5 sm:flex-row sm:items-center"
+              className="mt-8 flex flex-col items-stretch gap-4 sm:flex-row sm:items-center"
             >
               <a
                 href={`https://t.me/${telegramLink}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group inline-flex items-center justify-center gap-2.5 rounded-full bg-btn-color px-8 py-4 text-sm font-semibold text-primary-foreground shadow-lg shadow-btn-color/20 transition-all duration-300 hover:-translate-y-0.5 hover:opacity-95 hover:shadow-xl hover:shadow-btn-color/30 active:translate-y-0"
+                className="group inline-flex items-center justify-center gap-2 rounded-full bg-btn-color text-sm font-semibold text-primary-foreground shadow-lg shadow-btn-color/20 transition-all duration-300 hover:-translate-y-0.5 hover:opacity-95 hover:shadow-xl hover:shadow-btn-color/30 active:translate-y-0 h-12 px-8"
               >
                 <span>Написать в Telegram</span>
                 <svg
@@ -123,7 +123,7 @@ export function CareerCTA({ className = "" }: CareersCTAProps) {
 
               <Link
                 href="/careers"
-                className="inline-flex items-center justify-center rounded-full border border-border/80 bg-background/50 px-7 py-4 text-sm font-semibold text-foreground backdrop-blur-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-border hover:bg-muted active:translate-y-0"
+                className="inline-flex items-center justify-center rounded-full border border-border/80 bg-background/50 text-sm font-semibold text-foreground backdrop-blur-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-border hover:bg-muted active:translate-y-0 h-12 px-8"
               >
                 Смотреть роли
               </Link>

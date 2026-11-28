@@ -19,32 +19,32 @@ export function CTA({ className = "" }: CareersCTAProps) {
           </div>
 
           <div className="relative mx-auto max-w-2xl">
-            <p className="mb-3 text-sm font-semibold tracking-widest text-btn-color uppercase">
+            <p className="mb-4 text-sm font-semibold tracking-widest text-btn-color uppercase">
               08 — CTA
             </p>
 
-            <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+            <h2 className="text-2xl font-bold tracking-tight text-foreground sm:text-4xl">
               Готов работать в системе, которая растёт?
             </h2>
 
-            <p className="mt-5 text-base leading-relaxed text-muted-foreground sm:text-lg">
+            <p className="mt-6 text-base text-muted-foreground sm:text-lg">
               Если тебе близок структурный подход, ясные задачи и работа,
               которая напрямую влияет на развитие проектов — посмотри открытые
               роли и выбери ту, где твои навыки дадут максимальный эффект.
             </p>
 
-            <p className="mt-4 text-base leading-relaxed text-muted-foreground sm:text-lg">
+            <p className="mt-4 text-base text-muted-foreground sm:text-lg">
               Отправь резюме в Telegram. Если профиль подойдёт под текущие
               задачи — я свяжусь. Если нет — добавлю в базу и вернусь, когда
               появится подходящая роль.
             </p>
 
-            <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
+            <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
               <a
                 href={`https://t.me/${telegramLink}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-full bg-btn-color px-8 py-3.5 text-sm font-semibold text-primary-foreground transition hover:opacity-90"
+                className="inline-flex items-center gap-2 rounded-full bg-btn-color text-sm font-semibold text-primary-foreground transition hover:opacity-90 h-12 px-8"
               >
                 Написать в Telegram
                 <svg
@@ -58,7 +58,7 @@ export function CTA({ className = "" }: CareersCTAProps) {
 
               <Link
                 href="/careers"
-                className="inline-flex items-center gap-2 rounded-full border border-border bg-background px-8 py-3.5 text-sm font-semibold text-foreground transition hover:bg-muted"
+                className="inline-flex items-center gap-2 rounded-full border border-border bg-background text-sm font-semibold text-foreground transition hover:bg-muted h-12 px-8"
               >
                 Смотреть роли
               </Link>

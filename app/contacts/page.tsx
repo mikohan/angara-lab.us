@@ -22,10 +22,10 @@ export default function ContactPage() {
             <p className="mb-4 text-sm font-semibold tracking-widest text-btn-color uppercase">
               Связь
             </p>
-            <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
+            <h1 className="text-4xl font-bold tracking-tight">
               Давайте обсудим
             </h1>
-            <p className="mt-5 text-lg leading-relaxed text-muted-foreground sm:text-xl">
+            <p className="mt-6 text-lg text-muted-foreground">
               Напишите в Telegram или на почту — отвечаем быстро и по делу.
             </p>
           </div>
@@ -51,12 +51,12 @@ export default function ContactPage() {
                 </svg>
               </div>
 
-              <h2 className="mb-2 text-xl font-bold">Telegram</h2>
+              <h2 className="mb-2 text-lg font-bold">Telegram</h2>
               <p className="mb-6 text-sm text-muted-foreground">
                 Самый быстрый способ связаться
               </p>
 
-              <span className="inline-flex items-center gap-2 rounded-full bg-[#2AABEE] px-6 py-2.5 text-sm font-semibold text-white transition group-hover:opacity-90">
+              <span className="inline-flex items-center gap-2 rounded-full bg-[#2AABEE] text-sm font-semibold text-white transition group-hover:opacity-90 h-10 px-6">
                 {telegramUsername}
                 <svg
                   className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
@@ -95,12 +95,12 @@ export default function ContactPage() {
                 </svg>
               </div>
 
-              <h2 className="mb-2 text-xl font-bold">Email</h2>
+              <h2 className="mb-2 text-lg font-bold">Email</h2>
               <p className="mb-6 text-sm text-muted-foreground">
                 Для подробных предложений и документов
               </p>
 
-              <span className="inline-flex items-center gap-2 rounded-full bg-btn-color px-6 py-2.5 text-sm font-semibold text-primary-foreground transition group-hover:opacity-90">
+              <span className="inline-flex items-center gap-2 rounded-full bg-btn-color text-sm font-semibold text-primary-foreground transition group-hover:opacity-90 h-10 px-6">
                 {email}
                 <svg
                   className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
@@ -129,21 +129,21 @@ export default function ContactPage() {
           {/* Optional extra info */}
           <div className="mt-16 grid gap-6 rounded-3xl border border-border bg-card p-8 sm:grid-cols-3 sm:p-10">
             <div className="text-center">
-              <div className="mb-3 text-2xl font-bold text-btn-color">1</div>
+              <div className="mb-4 text-2xl font-bold text-btn-color">1</div>
               <h3 className="mb-1 font-semibold">Напишите</h3>
               <p className="text-sm text-muted-foreground">
                 Telegram или email — как вам удобнее
               </p>
             </div>
             <div className="text-center">
-              <div className="mb-3 text-2xl font-bold text-btn-color">2</div>
+              <div className="mb-4 text-2xl font-bold text-btn-color">2</div>
               <h3 className="mb-1 font-semibold">Обсудим задачу</h3>
               <p className="text-sm text-muted-foreground">
                 Коротко расскажите, что нужно
               </p>
             </div>
             <div className="text-center">
-              <div className="mb-3 text-2xl font-bold text-btn-color">3</div>
+              <div className="mb-4 text-2xl font-bold text-btn-color">3</div>
               <h3 className="mb-1 font-semibold">Начнём работу</h3>
               <p className="text-sm text-muted-foreground">
                 Предложим решение и следующие шаги

@@ -36,10 +36,10 @@ export function WorkPrinciples({ className = "" }: WorkPrinciplesProps) {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="mx-auto mb-14 max-w-2xl text-center">
-          <p className="mb-3 text-sm font-semibold tracking-widest text-btn-color uppercase">
+          <p className="mb-4 text-sm font-semibold tracking-widest text-btn-color uppercase">
             04 — Work Principles
           </p>
-          <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+          <h2 className="text-2xl font-bold tracking-tight text-foreground sm:text-4xl">
             Принципы работы
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
@@ -54,7 +54,7 @@ export function WorkPrinciples({ className = "" }: WorkPrinciplesProps) {
               key={item.title}
               className="rounded-2xl border border-border bg-card p-6 sm:p-8"
             >
-              <div className="mb-4 flex items-center gap-3">
+              <div className="mb-4 flex items-center gap-4">
                 <span className="flex h-8 w-8 items-center justify-center rounded-full bg-btn-color/15 text-sm font-semibold text-btn-color">
                   {index + 1}
                 </span>
@@ -62,7 +62,7 @@ export function WorkPrinciples({ className = "" }: WorkPrinciplesProps) {
                   {item.title}
                 </h3>
               </div>
-              <p className="text-sm leading-relaxed text-muted-foreground sm:text-base">
+              <p className="text-sm text-muted-foreground sm:text-base">
                 {item.description}
               </p>
             </div>

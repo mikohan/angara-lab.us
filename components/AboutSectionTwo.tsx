@@ -48,10 +48,10 @@ export function AboutSectionTwo({ className = "" }: AboutSectionTwoProps) {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="mx-auto mb-14 max-w-2xl text-center">
-          <p className="mb-3 text-sm font-semibold tracking-widest text-btn-color uppercase">
+          <p className="mb-4 text-sm font-semibold tracking-widest text-btn-color uppercase">
             03 — About Company
           </p>
-          <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+          <h2 className="text-2xl font-bold tracking-tight text-foreground sm:text-4xl">
             О компании
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
@@ -62,11 +62,11 @@ export function AboutSectionTwo({ className = "" }: AboutSectionTwoProps) {
 
         {/* Intro */}
         <div className="mx-auto mb-12 max-w-3xl text-center">
-          <p className="text-base leading-relaxed text-muted-foreground sm:text-lg">
+          <p className="text-base text-muted-foreground sm:text-lg">
             Мы не оказываем услуги руками. Мы строим системы, которые позволяют
             проектам расти предсказуемо.
           </p>
-          <p className="mt-4 text-base leading-relaxed text-muted-foreground sm:text-lg">
+          <p className="mt-4 text-base text-muted-foreground sm:text-lg">
             Проекты работают как продукт: есть спрос → есть выполнение → есть
             масштабирование → есть система.
           </p>
@@ -75,14 +75,14 @@ export function AboutSectionTwo({ className = "" }: AboutSectionTwoProps) {
         {/* What we build + How we grow */}
         <div className="mx-auto mb-12 grid max-w-5xl gap-6 md:grid-cols-2">
           <div className="rounded-2xl border border-border bg-card p-6 sm:p-8">
-            <h3 className="mb-5 text-lg font-bold text-foreground">
+            <h3 className="mb-6 text-lg font-bold text-foreground">
               Мы строим
             </h3>
-            <ul className="space-y-3">
+            <ul className="space-y-4">
               {buildPoints.map((point) => (
-                <li key={point} className="flex gap-3">
-                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-btn-color" />
-                  <span className="leading-relaxed text-muted-foreground">
+                <li key={point} className="flex gap-4">
+                  <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-btn-color" />
+                  <span className="text-muted-foreground">
                     {point}
                   </span>
                 </li>
@@ -91,14 +91,14 @@ export function AboutSectionTwo({ className = "" }: AboutSectionTwoProps) {
           </div>
 
           <div className="rounded-2xl border border-border bg-card p-6 sm:p-8">
-            <h3 className="mb-5 text-lg font-bold text-foreground">
+            <h3 className="mb-6 text-lg font-bold text-foreground">
               Как мы растём
             </h3>
-            <ul className="space-y-3">
+            <ul className="space-y-4">
               {growthPoints.map((point) => (
-                <li key={point} className="flex gap-3">
-                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-btn-color" />
-                  <span className="leading-relaxed text-muted-foreground">
+                <li key={point} className="flex gap-4">
+                  <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-btn-color" />
+                  <span className="text-muted-foreground">
                     {point}
                   </span>
                 </li>
@@ -116,7 +116,7 @@ export function AboutSectionTwo({ className = "" }: AboutSectionTwoProps) {
             {numbers.map((item) => (
               <div
                 key={item.label}
-                className="rounded-2xl border border-border bg-card p-5 text-center sm:p-6"
+                className="rounded-2xl border border-border bg-card p-6 text-center sm:p-6"
               >
                 <p className="text-sm text-muted-foreground">{item.label}</p>
                 <p className="mt-2 text-2xl font-bold tracking-tight text-foreground">
@@ -129,7 +129,7 @@ export function AboutSectionTwo({ className = "" }: AboutSectionTwoProps) {
             ))}
           </div>
 
-          <p className="mx-auto mt-8 max-w-2xl text-center text-sm leading-relaxed text-muted-foreground sm:text-base">
+          <p className="mx-auto mt-8 max-w-2xl text-center text-sm text-muted-foreground sm:text-base">
             Эти цифры — результат маркетинговых систем, контента и управляемых
             процессов, а не ручного хаоса.
           </p>

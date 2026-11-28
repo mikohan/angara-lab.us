@@ -11,10 +11,10 @@ export function Compensation({ className = "" }: CompensationProps) {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="mx-auto mb-14 max-w-2xl text-center">
-          <p className="mb-3 text-sm font-semibold tracking-widest text-btn-color uppercase">
+          <p className="mb-4 text-sm font-semibold tracking-widest text-btn-color uppercase">
             06 — Compensation
           </p>
-          <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+          <h2 className="text-2xl font-bold tracking-tight text-foreground sm:text-4xl">
             Компенсация
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
@@ -37,12 +37,12 @@ export function Compensation({ className = "" }: CompensationProps) {
 
           {/* Single text block */}
           <div className="space-y-6 text-muted-foreground">
-            <p className="leading-relaxed">
+            <p className="">
               Компенсация состоит из двух элементов: фиксированной части и
               гибкой части.
             </p>
 
-            <p className="leading-relaxed">
+            <p className="">
               <span className="font-medium text-foreground">
                 Фиксированная часть
               </span>{" "}
@@ -52,14 +52,14 @@ export function Compensation({ className = "" }: CompensationProps) {
               создаёт предсказуемость.
             </p>
 
-            <p className="leading-relaxed">
+            <p className="">
               <span className="font-medium text-foreground">Гибкая часть</span>{" "}
               — бонус за выполнение месячного плана. Он заранее определён и
               привязан к ключевым показателям роли. Если показатели удержаны на
               нужном уровне, бонус включается автоматически.
             </p>
 
-            <p className="leading-relaxed text-foreground">
+            <p className="text-foreground">
               Рост компенсации происходит тогда, когда зона ответственности
               расширяется. Если специалист берёт на себя новую функцию, которая
               делает процессы устойчивее и улучшает работу команды,

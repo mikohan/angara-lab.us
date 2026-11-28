@@ -27,7 +27,7 @@ export function BenefitsSection() {
       </div>
 
       <div className="mt-8 w-full items-center md:mt-32 md:flex md:justify-between md:gap-8">
-        <ul className="mt-4 flex list-none flex-col gap-8 font-light md:mt-0 md:w-1/2 md:px-16">
+        <ul className="mt-4 flex list-none flex-col gap-8 font-normal md:mt-0 md:w-1/2 md:px-16">
           <li className="flex items-center gap-4">
             <div className="text-primary">
               <BadgeDollarSign />

@@ -86,7 +86,7 @@ export function Navbar() {
             <SheetHeader>
               <SheetTitle className="sr-only">Меню</SheetTitle>
             </SheetHeader>
-            <nav className="mt-6 flex flex-col gap-6 pl-8 text-xl font-semibold">
+            <nav className="mt-6 flex flex-col gap-6 pl-8 text-lg font-semibold">
               {links.map((l, i) => (
                 <Link
                   key={i}

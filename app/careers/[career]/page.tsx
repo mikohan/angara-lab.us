@@ -51,8 +51,8 @@ export default async function VacancyPage({
               Все вакансии
             </Link>
 
-            <div className="mb-5 flex flex-wrap items-center gap-3">
-              <span className="rounded-full bg-btn-color/15 px-3 py-1 text-xs font-semibold text-btn-color">
+            <div className="mb-6 flex flex-wrap items-center gap-4">
+              <span className="rounded-full bg-btn-color/15 text-sm font-semibold text-btn-color h-8 px-4 inline-flex items-center">
                 {vacancy.department}
               </span>
               <span className="text-sm text-muted-foreground">
@@ -60,12 +60,12 @@ export default async function VacancyPage({
               </span>
             </div>
 
-            <h1 className="text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
+            <h1 className="text-2xl font-bold tracking-tight sm:text-4xl">
               {vacancy.title}
             </h1>
 
             <div className="mt-6 flex flex-wrap gap-4 text-sm text-muted-foreground">
-              <span className="inline-flex items-center gap-1.5">
+              <span className="inline-flex items-center gap-2">
                 <svg
                   className="h-4 w-4"
                   fill="none"
@@ -95,7 +95,7 @@ export default async function VacancyPage({
               {vacancy.tags.map((tag) => (
                 <span
                   key={tag}
-                  className="rounded-lg border border-border bg-card px-3 py-1 text-xs font-medium text-muted-foreground"
+                  className="rounded-lg border border-border bg-card px-4 py-1 text-sm font-medium text-muted-foreground"
                 >
                   {tag}
                 </span>
@@ -111,22 +111,22 @@ export default async function VacancyPage({
             <div className="space-y-12">
               {/* About */}
               <section>
-                <h2 className="mb-4 text-xl font-bold">О роли</h2>
-                <p className="leading-relaxed text-muted-foreground">
+                <h2 className="mb-4 text-lg font-bold">О роли</h2>
+                <p className="text-muted-foreground">
                   {vacancy.fullDescription}
                 </p>
               </section>
 
               {/* Responsibilities */}
               <section>
-                <h2 className="mb-4 text-xl font-bold">
+                <h2 className="mb-4 text-lg font-bold">
                   Чем предстоит заниматься
                 </h2>
-                <ul className="space-y-3">
+                <ul className="space-y-4">
                   {vacancy.responsibilities.map((item) => (
-                    <li key={item} className="flex gap-3 text-muted-foreground">
-                      <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-btn-color" />
-                      <span className="leading-relaxed">{item}</span>
+                    <li key={item} className="flex gap-4 text-muted-foreground">
+                      <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-btn-color" />
+                      <span className="">{item}</span>
                     </li>
                   ))}
                 </ul>
@@ -134,12 +134,12 @@ export default async function VacancyPage({
 
               {/* Requirements */}
               <section>
-                <h2 className="mb-4 text-xl font-bold">Требования</h2>
-                <ul className="space-y-3">
+                <h2 className="mb-4 text-lg font-bold">Требования</h2>
+                <ul className="space-y-4">
                   {vacancy.requirements.map((item) => (
-                    <li key={item} className="flex gap-3 text-muted-foreground">
-                      <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-btn-color" />
-                      <span className="leading-relaxed">{item}</span>
+                    <li key={item} className="flex gap-4 text-muted-foreground">
+                      <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-btn-color" />
+                      <span className="">{item}</span>
                     </li>
                   ))}
                 </ul>
@@ -148,15 +148,15 @@ export default async function VacancyPage({
               {/* Nice to have */}
               {vacancy.niceToHave.length > 0 && (
                 <section>
-                  <h2 className="mb-4 text-xl font-bold">Будет плюсом</h2>
-                  <ul className="space-y-3">
+                  <h2 className="mb-4 text-lg font-bold">Будет плюсом</h2>
+                  <ul className="space-y-4">
                     {vacancy.niceToHave.map((item) => (
                       <li
                         key={item}
-                        className="flex gap-3 text-muted-foreground"
+                        className="flex gap-4 text-muted-foreground"
                       >
-                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-muted-foreground/50" />
-                        <span className="leading-relaxed">{item}</span>
+                        <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-muted-foreground/50" />
+                        <span className="">{item}</span>
                       </li>
                     ))}
                   </ul>
@@ -165,12 +165,12 @@ export default async function VacancyPage({
 
               {/* Benefits */}
               <section>
-                <h2 className="mb-4 text-xl font-bold">Что предлагаем</h2>
-                <ul className="space-y-3">
+                <h2 className="mb-4 text-lg font-bold">Что предлагаем</h2>
+                <ul className="space-y-4">
                   {vacancy.benefits.map((item) => (
-                    <li key={item} className="flex gap-3 text-muted-foreground">
-                      <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-500" />
-                      <span className="leading-relaxed">{item}</span>
+                    <li key={item} className="flex gap-4 text-muted-foreground">
+                      <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-emerald-500" />
+                      <span className="">{item}</span>
                     </li>
                   ))}
                 </ul>
@@ -181,14 +181,14 @@ export default async function VacancyPage({
             <aside className="lg:sticky lg:top-24 lg:self-start">
               <div className="rounded-2xl border border-border bg-card p-6 shadow-sm">
                 <h3 className="mb-4 font-semibold">Откликнуться</h3>
-                <p className="mb-6 text-sm leading-relaxed text-muted-foreground">
+                <p className="mb-6 text-sm text-muted-foreground">
                   Пришлите резюме и несколько слов о себе. Мы ответим в течение
                   нескольких дней.
                 </p>
                 {button ? (
                   <a
                     href={button}
-                    className="flex w-full items-center justify-center gap-2 rounded-full bg-btn-color px-6 py-3 text-sm font-semibold text-primary-foreground transition hover:opacity-90"
+                    className="flex w-full items-center justify-center gap-2 rounded-full bg-btn-color text-sm font-semibold text-primary-foreground transition hover:opacity-90 h-12 px-8"
                   >
                     Заполните форму
                     <svg
@@ -208,7 +208,7 @@ export default async function VacancyPage({
                 ) : (
                   <a
                     href={`mailto:${process.env.NEXT_PUBLIC_COMPANY_EMAIL}?subject=Отклик на вакансию: ${vacancy.title}`}
-                    className="flex w-full items-center justify-center gap-2 rounded-full bg-btn-color px-6 py-3 text-sm font-semibold text-primary-foreground transition hover:opacity-90"
+                    className="flex w-full items-center justify-center gap-2 rounded-full bg-btn-color text-sm font-semibold text-primary-foreground transition hover:opacity-90 h-12 px-8"
                   >
                     Отправить резюме
                     <svg
@@ -227,7 +227,7 @@ export default async function VacancyPage({
                   </a>
                 )}
 
-                <div className="mt-6 space-y-3 border-t border-border pt-6 text-sm">
+                <div className="mt-6 space-y-4 border-t border-border pt-6 text-sm">
                   <div className="flex justify-between">
                     <span className="text-muted-foreground">Формат</span>
                     <span className="font-medium">{vacancy.type}</span>

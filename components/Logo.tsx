@@ -4,7 +4,7 @@ import { motion } from "framer-motion"
 export function Logo() {
   return (
     <div>
-      <Link href="/" className="text-xl font-semibold">
+      <Link href="/" className="text-lg font-semibold">
         {/* <span className="bg-linear-to-r from-blue-900 to-blue-400 bg-clip-text font-bold text-transparent"> */}
         <motion.span
           animate={{

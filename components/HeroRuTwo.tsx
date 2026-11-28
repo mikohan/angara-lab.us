@@ -41,7 +41,7 @@ export function HeroRuTwo() {
             {/* box for h1 circler function */}
             <div>
               <RoughNotationGroup show={show}>
-                <h1 className="text-3xl leading-normal font-bold tracking-normal text-foreground md:text-5xl">
+                <h1 className="text-2xl font-bold tracking-normal text-foreground md:text-4xl">
                   Нужен системный
                   <RoughNotation
                     type="highlight"

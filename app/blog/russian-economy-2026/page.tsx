@@ -11,13 +11,13 @@ export default function RussianEconomyReport() {
         <article className="prose prose-lg prose-slate dark:prose-invert mt-20 max-w-none">
           {/* Title */}
           <header className="mb-16 text-center">
-            <p className="mb-3 text-sm font-semibold tracking-widest text-rose-600 uppercase">
+            <p className="mb-4 text-sm font-semibold tracking-widest text-rose-600 uppercase">
               Экспертный отчёт · Июль 2026
             </p>
-            <h1 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl dark:text-white">
+            <h1 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-white">
               Состояние российской экономики
             </h1>
-            <p className="mt-4 text-xl text-slate-600 dark:text-slate-300">
+            <p className="mt-4 text-lg text-slate-600 dark:text-slate-300">
               Глубокий анализ и честный прогноз до конца 2026 года
             </p>
             <div className="mx-auto mt-6 h-1 w-24 rounded-full bg-rose-600" />
@@ -42,7 +42,7 @@ export default function RussianEconomyReport() {
 
           {/* Section 1 */}
           <section className="mb-16">
-            <h2 className="mb-6 flex items-center gap-3 text-2xl font-bold text-slate-900 dark:text-white">
+            <h2 className="mb-6 flex items-center gap-4 text-2xl font-bold text-slate-900 dark:text-white">
               <span className="flex h-8 w-8 items-center justify-center rounded-full bg-rose-600 text-sm text-white">
                 1
               </span>
@@ -50,7 +50,7 @@ export default function RussianEconomyReport() {
             </h2>
 
             <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6 dark:border-slate-700 dark:bg-slate-800/50">
-              <p className="leading-relaxed text-slate-700 dark:text-slate-300">
+              <p className="text-slate-700 dark:text-slate-300">
                 Видео (YouTube, канал Владислава Жуковского, стрим с профессором
                 Игорем Липсицем) посвящено критическому разбору текущей
                 макроэкономической ситуации. Название и описание прямо отражают
@@ -59,10 +59,10 @@ export default function RussianEconomyReport() {
               </p>
             </div>
 
-            <h3 className="mt-8 mb-4 text-xl font-semibold text-slate-800 dark:text-slate-200">
+            <h3 className="mt-8 mb-4 text-lg font-semibold text-slate-800 dark:text-slate-200">
               Основные темы стрима
             </h3>
-            <ul className="space-y-3">
+            <ul className="space-y-4">
               {[
                 "Снижение ключевой ставки ЦБ на 0,25 п.п. до 14 % под давлением Путина при инфляционных ожиданиях 14,7 %",
                 "Признание Набиуллиной «развала бюджета» и прогноз дефицита свыше 8,5 трлн руб. в 2026 году",
@@ -70,8 +70,8 @@ export default function RussianEconomyReport() {
                 "Удары БПЛА по складам Wildberries → риски массовых банкротств МСБ и кризиса неплатежей",
                 "Топливный кризис → угроза продовольственных перебоев осенью и региональной напряжённости",
               ].map((item, i) => (
-                <li key={i} className="flex gap-3">
-                  <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-rose-500" />
+                <li key={i} className="flex gap-4">
+                  <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-rose-500" />
                   <span className="text-slate-700 dark:text-slate-300">
                     {item}
                   </span>
@@ -82,7 +82,7 @@ export default function RussianEconomyReport() {
 
           {/* Section 2 */}
           <section className="mb-16">
-            <h2 className="mb-8 flex items-center gap-3 text-2xl font-bold text-slate-900 dark:text-white">
+            <h2 className="mb-8 flex items-center gap-4 text-2xl font-bold text-slate-900 dark:text-white">
               <span className="flex h-8 w-8 items-center justify-center rounded-full bg-rose-600 text-sm text-white">
                 2
               </span>
@@ -92,10 +92,10 @@ export default function RussianEconomyReport() {
             <div className="grid gap-6 md:grid-cols-2">
               {/* GDP Card */}
               <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-700 dark:bg-slate-800">
-                <div className="mb-3 flex items-center gap-2">
+                <div className="mb-4 flex items-center gap-2">
                   <div className="rounded-lg bg-blue-100 p-2 dark:bg-blue-900/40">
                     <svg
-                      className="h-5 w-5 text-blue-600"
+                      className="h-6 w-6 text-blue-600"
                       fill="none"
                       viewBox="0 0 24 24"
                       stroke="currentColor"
@@ -112,7 +112,7 @@ export default function RussianEconomyReport() {
                     ВВП и рост
                   </h3>
                 </div>
-                <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                <p className="text-sm text-slate-600 dark:text-slate-300">
                   Экономика на грани рецессии. В I квартале 2026 ВВП сократился
                   (–0,2 % … –0,5 %). ЦБ понизил прогноз на 2026 до 0,0–1,0 %.
                   Военный сектор поддерживает статистику, гражданский — в
@@ -122,10 +122,10 @@ export default function RussianEconomyReport() {
 
               {/* Inflation Card */}
               <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-700 dark:bg-slate-800">
-                <div className="mb-3 flex items-center gap-2">
+                <div className="mb-4 flex items-center gap-2">
                   <div className="rounded-lg bg-amber-100 p-2 dark:bg-amber-900/40">
                     <svg
-                      className="h-5 w-5 text-amber-600"
+                      className="h-6 w-6 text-amber-600"
                       fill="none"
                       viewBox="0 0 24 24"
                       stroke="currentColor"
@@ -142,7 +142,7 @@ export default function RussianEconomyReport() {
                     Инфляция
                   </h3>
                 </div>
-                <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                <p className="text-sm text-slate-600 dark:text-slate-300">
                   Официальная — около 5,5 %+ с тенденцией к росту. Наблюдаемая
                   населением — 14–15 %. Ожидания достигли 14,7 %. Топливный
                   кризис ускоряет рост цен.
@@ -151,10 +151,10 @@ export default function RussianEconomyReport() {
 
               {/* Budget Card */}
               <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-700 dark:bg-slate-800">
-                <div className="mb-3 flex items-center gap-2">
+                <div className="mb-4 flex items-center gap-2">
                   <div className="rounded-lg bg-rose-100 p-2 dark:bg-rose-900/40">
                     <svg
-                      className="h-5 w-5 text-rose-600"
+                      className="h-6 w-6 text-rose-600"
                       fill="none"
                       viewBox="0 0 24 24"
                       stroke="currentColor"
@@ -171,7 +171,7 @@ export default function RussianEconomyReport() {
                     Бюджет
                   </h3>
                 </div>
-                <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                <p className="text-sm text-slate-600 dark:text-slate-300">
                   Дефицит за январь–июнь ≈ 6 трлн руб. Прогноз Набиуллиной —
                   более 8,5 трлн. ФНБ истощён. Минфин отменяет аукционы ОФЗ и
                   засекречивает остатки.
@@ -180,10 +180,10 @@ export default function RussianEconomyReport() {
 
               {/* Fuel Card */}
               <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-700 dark:bg-slate-800">
-                <div className="mb-3 flex items-center gap-2">
+                <div className="mb-4 flex items-center gap-2">
                   <div className="rounded-lg bg-orange-100 p-2 dark:bg-orange-900/40">
                     <svg
-                      className="h-5 w-5 text-orange-600"
+                      className="h-6 w-6 text-orange-600"
                       fill="none"
                       viewBox="0 0 24 24"
                       stroke="currentColor"
@@ -200,7 +200,7 @@ export default function RussianEconomyReport() {
                     Топливный кризис
                   </h3>
                 </div>
-                <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                <p className="text-sm text-slate-600 dark:text-slate-300">
                   Атаки на НПЗ сократили мощности (до ~30 %). Дефицит бензина и
                   дизеля, очереди, рост цен. Удары по складам Wildberries
                   парализуют логистику МСБ.
@@ -211,16 +211,16 @@ export default function RussianEconomyReport() {
             {/* Banking & Social */}
             <div className="mt-8 grid gap-6 md:grid-cols-2">
               <div className="rounded-2xl bg-slate-900 p-6 text-white dark:bg-slate-950">
-                <h3 className="mb-3 font-semibold">Банковская система</h3>
-                <p className="text-sm leading-relaxed text-slate-300">
+                <h3 className="mb-4 font-semibold">Банковская система</h3>
+                <p className="text-sm text-slate-300">
                   Отток наличных ~13 млрд руб./день (пятый месяц подряд). В июне
                   прирост наличных почти 450 млрд. Корпоративная задолженность и
                   просрочки растут. Кризис неплатежей усиливается.
                 </p>
               </div>
               <div className="rounded-2xl bg-slate-900 p-6 text-white dark:bg-slate-950">
-                <h3 className="mb-3 font-semibold">Социальная картина</h3>
-                <p className="text-sm leading-relaxed text-slate-300">
+                <h3 className="mb-4 font-semibold">Социальная картина</h3>
+                <p className="text-sm text-slate-300">
                   Реальные доходы под давлением. Бедность на высоком уровне.
                   Регионы сталкиваются с топливным дефицитом и рисками
                   продовольственных перебоев осенью.
@@ -248,7 +248,7 @@ export default function RussianEconomyReport() {
 
           {/* Section 3 */}
           <section className="mb-16">
-            <h2 className="mb-6 flex items-center gap-3 text-2xl font-bold text-slate-900 dark:text-white">
+            <h2 className="mb-6 flex items-center gap-4 text-2xl font-bold text-slate-900 dark:text-white">
               <span className="flex h-8 w-8 items-center justify-center rounded-full bg-rose-600 text-sm text-white">
                 3
               </span>
@@ -256,22 +256,22 @@ export default function RussianEconomyReport() {
             </h2>
 
             <div className="space-y-6">
-              <div className="rounded-xl border-l-4 border-rose-500 bg-rose-50 p-5 dark:bg-rose-950/30">
+              <div className="rounded-xl border-l-4 border-rose-500 bg-rose-50 p-6 dark:bg-rose-950/30">
                 <h3 className="mb-2 font-semibold text-rose-800 dark:text-rose-300">
                   Бюджетный тупик и «выбор гиперинфляции»
                 </h3>
-                <p className="text-sm leading-relaxed text-slate-700 dark:text-slate-300">
+                <p className="text-sm text-slate-700 dark:text-slate-300">
                   Давление на снижение ставки при росте военных расходов создаёт
                   конфликт ДКП и фискальной политики. Переход к финансированию
                   через госбанки и возможную эмиссию ускорит инфляцию.
                 </p>
               </div>
 
-              <div className="rounded-xl border-l-4 border-amber-500 bg-amber-50 p-5 dark:bg-amber-950/30">
+              <div className="rounded-xl border-l-4 border-amber-500 bg-amber-50 p-6 dark:bg-amber-950/30">
                 <h3 className="mb-2 font-semibold text-amber-800 dark:text-amber-300">
                   Топливно-логистический шок
                 </h3>
-                <p className="text-sm leading-relaxed text-slate-700 dark:text-slate-300">
+                <p className="text-sm text-slate-700 dark:text-slate-300">
                   Удары по НПЗ и складам Wildberries — системный фактор. Осенью
                   возможны локальные дефициты продуктов и резкий рост цен.
                   Полномасштабный голод маловероятен, но региональные кризисы —
@@ -279,11 +279,11 @@ export default function RussianEconomyReport() {
                 </p>
               </div>
 
-              <div className="rounded-xl border-l-4 border-blue-500 bg-blue-50 p-5 dark:bg-blue-950/30">
+              <div className="rounded-xl border-l-4 border-blue-500 bg-blue-50 p-6 dark:bg-blue-950/30">
                 <h3 className="mb-2 font-semibold text-blue-800 dark:text-blue-300">
                   Кризис неплатежей и доверие
                 </h3>
-                <p className="text-sm leading-relaxed text-slate-700 dark:text-slate-300">
+                <p className="text-sm text-slate-700 dark:text-slate-300">
                   Высокие ставки + падение спроса + логистические шоки = волна
                   банкротств. Отток наличных и засекречивание бюджетных данных —
                   признаки падения доверия.
@@ -294,7 +294,7 @@ export default function RussianEconomyReport() {
 
           {/* Section 4 - Forecast */}
           <section className="mb-16">
-            <h2 className="mb-8 flex items-center gap-3 text-2xl font-bold text-slate-900 dark:text-white">
+            <h2 className="mb-8 flex items-center gap-4 text-2xl font-bold text-slate-900 dark:text-white">
               <span className="flex h-8 w-8 items-center justify-center rounded-full bg-rose-600 text-sm text-white">
                 4
               </span>
@@ -304,10 +304,10 @@ export default function RussianEconomyReport() {
             <div className="grid gap-6 lg:grid-cols-3">
               {/* Base */}
               <div className="relative overflow-hidden rounded-2xl border-2 border-emerald-200 bg-emerald-50 p-6 dark:border-emerald-800 dark:bg-emerald-950/40">
-                <div className="absolute top-4 right-4 rounded-full bg-emerald-600 px-3 py-1 text-xs font-bold text-white">
+                <div className="absolute top-4 right-4 rounded-full bg-emerald-600 text-sm font-bold text-white h-8 px-4 inline-flex items-center">
                   ~55–60 %
                 </div>
-                <h3 className="mb-3 text-lg font-bold text-emerald-800 dark:text-emerald-300">
+                <h3 className="mb-4 text-lg font-bold text-emerald-800 dark:text-emerald-300">
                   Базовый сценарий
                 </h3>
                 <ul className="space-y-2 text-sm text-slate-700 dark:text-slate-300">
@@ -322,10 +322,10 @@ export default function RussianEconomyReport() {
 
               {/* Negative */}
               <div className="relative overflow-hidden rounded-2xl border-2 border-rose-200 bg-rose-50 p-6 dark:border-rose-800 dark:bg-rose-950/40">
-                <div className="absolute top-4 right-4 rounded-full bg-rose-600 px-3 py-1 text-xs font-bold text-white">
+                <div className="absolute top-4 right-4 rounded-full bg-rose-600 text-sm font-bold text-white h-8 px-4 inline-flex items-center">
                   ~30–35 %
                 </div>
-                <h3 className="mb-3 text-lg font-bold text-rose-800 dark:text-rose-300">
+                <h3 className="mb-4 text-lg font-bold text-rose-800 dark:text-rose-300">
                   Негативный сценарий
                 </h3>
                 <ul className="space-y-2 text-sm text-slate-700 dark:text-slate-300">
@@ -340,10 +340,10 @@ export default function RussianEconomyReport() {
 
               {/* Positive */}
               <div className="relative overflow-hidden rounded-2xl border-2 border-slate-200 bg-slate-50 p-6 dark:border-slate-700 dark:bg-slate-800/50">
-                <div className="absolute top-4 right-4 rounded-full bg-slate-500 px-3 py-1 text-xs font-bold text-white">
+                <div className="absolute top-4 right-4 rounded-full bg-slate-500 text-sm font-bold text-white h-8 px-4 inline-flex items-center">
                   ~10 %
                 </div>
-                <h3 className="mb-3 text-lg font-bold text-slate-800 dark:text-slate-200">
+                <h3 className="mb-4 text-lg font-bold text-slate-800 dark:text-slate-200">
                   Позитивный сценарий
                 </h3>
                 <ul className="space-y-2 text-sm text-slate-700 dark:text-slate-300">
@@ -360,7 +360,7 @@ export default function RussianEconomyReport() {
 
           {/* Conclusions */}
           <section className="mb-12">
-            <h2 className="mb-6 flex items-center gap-3 text-2xl font-bold text-slate-900 dark:text-white">
+            <h2 className="mb-6 flex items-center gap-4 text-2xl font-bold text-slate-900 dark:text-white">
               <span className="flex h-8 w-8 items-center justify-center rounded-full bg-rose-600 text-sm text-white">
                 5
               </span>
@@ -368,19 +368,19 @@ export default function RussianEconomyReport() {
             </h2>
 
             <div className="rounded-2xl bg-gradient-to-br from-slate-900 to-slate-800 p-8 text-white shadow-xl">
-              <p className="mb-4 leading-relaxed text-slate-200">
+              <p className="mb-4 text-slate-200">
                 Российская экономика в середине 2026 года находится в состоянии
                 структурного перегрева военного сектора при стагнации
                 гражданского, с рекордным бюджетным дефицитом, истощающимися
                 резервами и нарастающим инфляционным давлением.
               </p>
-              <p className="mb-4 leading-relaxed text-slate-200">
+              <p className="mb-4 text-slate-200">
                 До конца 2026 года наиболее вероятен сценарий «управляемой
                 деградации»: медленный рост или стагнация, повышенная инфляция,
                 усиление административного контроля, локальные кризисы — но без
                 мгновенного коллапса.
               </p>
-              <p className="leading-relaxed text-slate-200">
+              <p className="text-slate-200">
                 Гиперинфляция в классическом смысле маловероятна в ближайшие
                 месяцы, однако риск перехода к устойчиво высокой инфляции и
                 дальнейшего ухудшения качества жизни остаётся реальным.

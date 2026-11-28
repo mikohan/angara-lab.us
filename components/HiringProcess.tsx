@@ -63,10 +63,10 @@ export function HiringProcess({ className = "" }: HiringProcessProps) {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="mx-auto mb-14 max-w-2xl text-center">
-          <p className="mb-3 text-sm font-semibold tracking-widest text-btn-color uppercase">
+          <p className="mb-4 text-sm font-semibold tracking-widest text-btn-color uppercase">
             07 — Hiring Process
           </p>
-          <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+          <h2 className="text-2xl font-bold tracking-tight text-foreground sm:text-4xl">
             Процесс отбора
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
@@ -86,7 +86,7 @@ export function HiringProcess({ className = "" }: HiringProcessProps) {
             <motion.li
               key={item.stage}
               variants={itemVariants}
-              className="relative flex gap-5 pb-10 last:pb-0"
+              className="relative flex gap-6 pb-10 last:pb-0"
             >
               {/* Line */}
               {index !== stages.length - 1 && (
@@ -99,14 +99,14 @@ export function HiringProcess({ className = "" }: HiringProcessProps) {
               </div>
 
               {/* Content */}
-              <div className="pt-1.5">
-                <p className="text-xs font-semibold tracking-wider text-btn-color uppercase">
+              <div className="pt-2">
+                <p className="text-sm font-semibold tracking-wider text-btn-color uppercase">
                   {item.stage}
                 </p>
                 <h3 className="mt-1 text-lg font-bold text-foreground">
                   {item.title}
                 </h3>
-                <p className="mt-2 text-sm leading-relaxed text-muted-foreground sm:text-base">
+                <p className="mt-2 text-sm text-muted-foreground sm:text-base">
                   {item.description}
                 </p>
               </div>

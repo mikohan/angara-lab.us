@@ -96,10 +96,10 @@ export default function BlogPage() {
               <p className="mb-4 text-sm font-semibold tracking-widest text-rose-400 uppercase">
                 Аналитика и разборы
               </p>
-              <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">
+              <h1 className="text-4xl font-bold tracking-tight text-white">
                 Блог
               </h1>
-              <p className="mt-5 text-lg leading-relaxed text-slate-300 sm:text-xl">
+              <p className="mt-6 text-lg text-slate-300">
                 Глубокие материалы об экономике, финансах и том, что происходит
                 с Россией прямо сейчас. Без цензуры и розовых очков.
               </p>
@@ -115,7 +115,7 @@ export default function BlogPage() {
               className="group relative mb-16 block overflow-hidden rounded-3xl bg-white shadow-2xl transition-all duration-500 hover:-translate-y-1 hover:shadow-rose-500/10 dark:bg-slate-900"
             >
               <div className="grid lg:grid-cols-2">
-                <div className="relative aspect-[16/10] lg:aspect-auto lg:min-h-[420px]">
+                <div className="relative aspect-[16/10] lg:aspect-auto lg:min-h-[416px]">
                   <Image
                     src={featuredPost.image}
                     alt={featuredPost.title}
@@ -127,8 +127,8 @@ export default function BlogPage() {
                 </div>
 
                 <div className="flex flex-col justify-center p-8 sm:p-10 lg:p-12">
-                  <div className="mb-4 flex items-center gap-3">
-                    <span className="rounded-full bg-rose-100 px-3 py-1 text-xs font-semibold text-rose-700 dark:bg-rose-900/50 dark:text-rose-300">
+                  <div className="mb-4 flex items-center gap-4">
+                    <span className="rounded-full bg-rose-100 text-sm font-semibold text-rose-700 dark:bg-rose-900/50 dark:text-rose-300 h-8 px-4 inline-flex items-center">
                       {featuredPost.category}
                     </span>
                     <span className="text-sm text-slate-500 dark:text-slate-400">
@@ -136,11 +136,11 @@ export default function BlogPage() {
                     </span>
                   </div>
 
-                  <h2 className="mb-4 text-2xl leading-tight font-bold text-slate-900 transition-colors group-hover:text-rose-600 sm:text-3xl dark:text-white dark:group-hover:text-rose-400">
+                  <h2 className="mb-4 text-2xl font-bold text-slate-900 transition-colors group-hover:text-rose-600 dark:text-white dark:group-hover:text-rose-400">
                     {featuredPost.title}
                   </h2>
 
-                  <p className="mb-6 line-clamp-3 text-base leading-relaxed text-slate-600 dark:text-slate-300">
+                  <p className="mb-6 line-clamp-3 text-base text-slate-600 dark:text-slate-300">
                     {featuredPost.excerpt}
                   </p>
 
@@ -194,31 +194,31 @@ export default function BlogPage() {
                     className="object-cover transition-transform duration-500 group-hover:scale-110"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
-                  <span className="absolute top-4 left-4 rounded-full bg-white/95 px-3 py-1 text-xs font-semibold text-slate-800 backdrop-blur-sm dark:bg-slate-900/90 dark:text-white">
+                  <span className="absolute top-4 left-4 rounded-full bg-white/95 text-sm font-semibold text-slate-800 backdrop-blur-sm dark:bg-slate-900/90 dark:text-white h-8 px-4 inline-flex items-center">
                     {post.category}
                   </span>
                 </div>
 
                 {/* Content */}
                 <div className="flex flex-1 flex-col p-6">
-                  <div className="mb-3 flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
+                  <div className="mb-4 flex items-center gap-2 text-sm text-slate-500 dark:text-slate-400">
                     <time>{post.date}</time>
                     <span>·</span>
                     <span>{post.readTime}</span>
                   </div>
 
-                  <h3 className="mb-3 text-lg leading-snug font-bold text-slate-900 transition-colors group-hover:text-rose-600 dark:text-white dark:group-hover:text-rose-400">
+                  <h3 className="mb-4 text-lg font-bold text-slate-900 transition-colors group-hover:text-rose-600 dark:text-white dark:group-hover:text-rose-400">
                     {post.title}
                   </h3>
 
-                  <p className="mb-5 line-clamp-3 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+                  <p className="mb-6 line-clamp-3 flex-1 text-sm text-slate-600 dark:text-slate-400">
                     {post.excerpt}
                   </p>
 
-                  <div className="flex items-center gap-1.5 text-sm font-medium text-rose-600 dark:text-rose-400">
+                  <div className="flex items-center gap-2 text-sm font-medium text-rose-600 dark:text-rose-400">
                     Читать
                     <svg
-                      className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1"
+                      className="h-4 w-4 transition-transform group-hover:translate-x-1"
                       fill="none"
                       viewBox="0 0 24 24"
                       stroke="currentColor"
@@ -238,20 +238,20 @@ export default function BlogPage() {
 
           {/* Bottom CTA */}
           <div className="mt-20 mb-8 overflow-hidden rounded-3xl bg-gradient-to-br from-slate-900 via-slate-800 to-rose-950 p-10 text-center shadow-2xl sm:p-14">
-            <h3 className="text-2xl font-bold text-white sm:text-3xl">
+            <h3 className="text-2xl font-bold text-white">
               Хотите получать новые разборы первыми?
             </h3>
-            <p className="mx-auto mt-3 max-w-xl text-slate-300">
+            <p className="mx-auto mt-4 max-w-xl text-slate-300">
               Подписывайтесь — мы публикуем только честную аналитику без
               пропаганды и воды.
             </p>
-            <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+            <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
               <input
                 type="email"
                 placeholder="Ваш email"
-                className="w-full max-w-xs rounded-full border-0 bg-white/10 px-5 py-3 text-white placeholder:text-slate-400 focus:ring-2 focus:ring-rose-500 focus:outline-none"
+                className="w-full max-w-xs rounded-full border-0 bg-white/10 text-white placeholder:text-slate-400 focus:ring-2 focus:ring-rose-500 focus:outline-none h-12 px-8 inline-flex items-center"
               />
-              <button className="rounded-full bg-rose-600 px-8 py-3 font-semibold text-white transition hover:bg-rose-500">
+              <button className="rounded-full bg-rose-600 font-semibold text-white transition hover:bg-rose-500 h-12 px-8 inline-flex items-center">
                 Подписаться
               </button>
             </div>
