@@ -1,18 +1,10 @@
 // app/fonts.ts
-import { Manrope, Unbounded } from "next/font/google"
+import { Inter } from "next/font/google"
 
-// Both cover Latin + Cyrillic.
-// Unbounded: wide display face for h1/h2. Manrope: everything else.
-export const unbounded = Unbounded({
-  subsets: ["latin", "cyrillic"],
-  weight: ["500", "600", "700"],
-  variable: "--font-unbounded",
-  display: "swap",
-})
-
-export const manrope = Manrope({
+// Inter: one family for Russian and English (Latin + Cyrillic).
+export const inter = Inter({
   subsets: ["latin", "cyrillic"],
   weight: ["400", "500", "600", "700"],
-  variable: "--font-manrope",
+  variable: "--font-inter",
   display: "swap",
 })

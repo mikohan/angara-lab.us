@@ -70,8 +70,7 @@
 }
 
 :root {
-  --font-sans: var(--font-manrope);
-  --font-display: var(--font-unbounded);
+  --font-sans: var(--font-inter);
   --background: hsl(228 85% 97%);
   --foreground: hsl(210 40% 2%);
   --card: hsl(0 0% 91%);
@@ -178,10 +177,6 @@
   }
   html {
     @apply font-sans;
-  }
-  h1,
-  h2 {
-    font-family: var(--font-display);
   }
 
   .heading-h2 {
