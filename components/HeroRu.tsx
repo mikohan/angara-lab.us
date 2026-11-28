@@ -31,16 +31,15 @@ export default function HeroRu() {
           <div className="mt-4 flex flex-col gap-8">
             <div className="min-h-[120px] leading-normal md:min-h-[160px]">
               <h1 className="text-3xl leading-normal font-bold tracking-normal text-foreground md:text-5xl">
-                Angara Lab — маркетинговое агентство, которое строит системы
-                роста для сервисных проектов в США.
+                Удалённая работа в маркетинге реальных бизнесов в США.
               </h1>
             </div>
             <p className="text-lg tracking-tight text-muted-foreground">
-              Мы управляем маркетингом, контентом и операционной архитектурой
-              Angara Steamers и Playa Cleaning — и масштабируем их как
-              продуктовые проекты, а не как локальный сервис. Открытые роли для
-              тех, кто умеет строить маркетинговые системы, управлять ростом и
-              влиять на ключевые показатели.
+              Angara Lab ведёт два сервисных бизнеса в Лос‑Анджелесе: Angara
+              Steamers и Playa Cleaning. Сейчас ищем контент‑маркетолога и
+              операционного директора. У каждой роли один понятный главный
+              показатель, бонус за выполнение месячного плана и фиксированная
+              часть, которая растёт вместе с бизнесом.
             </p>
           </div>
 
