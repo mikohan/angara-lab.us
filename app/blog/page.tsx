@@ -4,6 +4,18 @@ import Link from "next/link"
 
 const posts = [
   {
+    slug: "closed-russia-winter-2026",
+    title: "Закрытая Россия: зима мобилизации и пустых заправок",
+    excerpt:
+      "Августовский прогноз о «закрытии страны» против реальности ноября: скрытая мобилизация, дефицит топлива, ограничения на выезд и прогноз на зиму 2026–2027.",
+    category: "Аналитика",
+    date: "29 ноября 2026",
+    readTime: "8 мин",
+    image:
+      "https://images.unsplash.com/photo-1547448415-e9f5b28e570d?q=80&w=2070&auto=format&fit=crop",
+    featured: true,
+  },
+  {
     slug: "russian-economy-2026",
     title:
       "Состояние российской экономики: глубокий анализ и прогноз до конца 2026",
@@ -14,7 +26,7 @@ const posts = [
     readTime: "18 мин",
     image:
       "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?q=80&w=2070&auto=format&fit=crop",
-    featured: true,
+    featured: false,
   },
   {
     slug: "fuel-crisis-russia",
