@@ -5,7 +5,7 @@ export default function ContactPage() {
     process.env.NEXT_PUBLIC_TELEGRAM || "@vladusabusiness"
   const telegramLink =
     process.env.NEXT_PUBLIC_TELEGRAM_LINK || "vladusabusiness"
-  const email = "hello@example.com" // замените на свой email
+  const email = process.env.NEXT_PUBLIC_COMPANY_EMAIL
 
   return (
     <PageAnimate>

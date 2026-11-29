@@ -16,7 +16,7 @@ export function Footer() {
             scroll={false}
             target="_blank"
             className="flex items-center gap-2"
-            href="mailto:manheeusa@gmail.com"
+            href={`mailto:${process.env.NEXT_PUBLIC_COMPANY_EMAIL}`}
           >
             <Image
               height={32}
@@ -24,7 +24,7 @@ export function Footer() {
               src={AtNegativeIcon}
               alt="Social icon Email"
             />
-            manheeusa@gmail.com
+            {process.env.NEXT_PUBLIC_COMPANY_EMAIL}
           </Link>
           <Link
             scroll={false}

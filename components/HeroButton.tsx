@@ -2,7 +2,7 @@ import { Sparkle } from "lucide-react"
 
 export function HeroButton() {
   const telegramLink =
-    process.env.NEXT_PUBLIC_TELEGRAM_LINK ?? "valdusabusiness"
+    process.env.NEXT_PUBLIC_TELEGRAM_LINK ?? "vladusabusiness"
 
   return (
     <a

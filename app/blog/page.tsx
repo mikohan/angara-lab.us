@@ -239,21 +239,26 @@ export default function BlogPage() {
           {/* Bottom CTA */}
           <div className="mt-20 mb-8 overflow-hidden rounded-3xl bg-gradient-to-br from-slate-900 via-slate-800 to-rose-950 p-10 text-center shadow-2xl sm:p-14">
             <h3 className="text-2xl font-bold text-white">
-              Хотите получать новые разборы первыми?
+              Хотите работать с нами?
             </h3>
             <p className="mx-auto mt-4 max-w-xl text-slate-300">
-              Подписывайтесь — мы публикуем только честную аналитику без
-              пропаганды и воды.
+              Смотрите открытые роли или пишите в Telegram — ответим лично.
             </p>
             <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
-              <input
-                type="email"
-                placeholder="Ваш email"
-                className="w-full max-w-xs rounded-full border-0 bg-white/10 text-white placeholder:text-slate-400 focus:ring-2 focus:ring-rose-500 focus:outline-none h-12 px-8 inline-flex items-center"
-              />
-              <button className="rounded-full bg-rose-600 font-semibold text-white transition hover:bg-rose-500 h-12 px-8 inline-flex items-center">
-                Подписаться
-              </button>
+              <Link
+                href="/careers"
+                className="inline-flex h-12 items-center rounded-full bg-rose-600 px-8 font-semibold text-white transition hover:bg-rose-500"
+              >
+                Открытые вакансии
+              </Link>
+              <a
+                href={`https://t.me/${process.env.NEXT_PUBLIC_TELEGRAM_LINK || "vladusabusiness"}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex h-12 items-center rounded-full border border-white/20 px-8 font-semibold text-white transition hover:bg-white/10"
+              >
+                Написать в Telegram
+              </a>
             </div>
           </div>
         </div>
