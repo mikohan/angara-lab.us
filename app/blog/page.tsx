@@ -111,13 +111,13 @@ export default function BlogPage() {
       <div className="min-h-screen bg-slate-50 dark:bg-slate-950">
         {/* Hero */}
         <section className="relative overflow-hidden bg-slate-900 pt-16 pb-20">
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-rose-900/40 via-slate-900 to-slate-900" />
-          <div className="absolute -top-20 -right-20 h-96 w-96 rounded-full bg-rose-600/20 blur-3xl" />
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-blue-900/40 via-slate-900 to-slate-900" />
+          <div className="absolute -top-20 -right-20 h-96 w-96 rounded-full bg-btn-color/20 blur-3xl" />
           <div className="absolute top-40 -left-20 h-72 w-72 rounded-full bg-blue-600/10 blur-3xl" />
 
           <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="max-w-3xl">
-              <p className="mb-4 text-sm font-semibold tracking-widest text-rose-400 uppercase">
+              <p className="mb-4 text-sm font-semibold tracking-widest text-btn-color uppercase">
                 Аналитика и разборы
               </p>
               <h1 className="text-4xl font-bold tracking-tight sm:text-display-sm sm:font-semibold lg:text-display text-white">
@@ -136,7 +136,7 @@ export default function BlogPage() {
           {featuredPost && (
             <Link
               href={`/blog/${featuredPost.slug}`}
-              className="group relative mb-16 block overflow-hidden rounded-3xl bg-white shadow-2xl transition-all duration-500 hover:-translate-y-1 hover:shadow-rose-500/10 dark:bg-slate-900"
+              className="group relative mb-16 block overflow-hidden rounded-3xl bg-white shadow-2xl transition-all duration-500 hover:-translate-y-1 hover:shadow-btn-color/10 dark:bg-slate-900"
             >
               <div className="grid lg:grid-cols-2">
                 <div className="relative aspect-[16/10] lg:aspect-auto lg:min-h-[416px]">
@@ -152,7 +152,7 @@ export default function BlogPage() {
 
                 <div className="flex flex-col justify-center p-8 sm:p-10 lg:p-12">
                   <div className="mb-4 flex items-center gap-4">
-                    <span className="rounded-full bg-rose-100 text-sm font-semibold text-rose-700 dark:bg-rose-900/50 dark:text-rose-300 h-8 px-4 inline-flex items-center">
+                    <span className="rounded-full bg-btn-color/15 text-sm font-semibold text-btn-color h-8 px-4 inline-flex items-center">
                       {featuredPost.category}
                     </span>
                     <span className="text-sm text-slate-500 dark:text-slate-400">
@@ -160,7 +160,7 @@ export default function BlogPage() {
                     </span>
                   </div>
 
-                  <h2 className="mb-4 text-2xl font-bold text-slate-900 transition-colors group-hover:text-rose-600 dark:text-white dark:group-hover:text-rose-400">
+                  <h2 className="mb-4 text-2xl font-bold text-slate-900 transition-colors group-hover:text-btn-color dark:text-white">
                     {featuredPost.title}
                   </h2>
 
@@ -168,7 +168,7 @@ export default function BlogPage() {
                     {featuredPost.excerpt}
                   </p>
 
-                  <div className="flex items-center gap-2 text-sm font-semibold text-rose-600 dark:text-rose-400">
+                  <div className="flex items-center gap-2 text-sm font-semibold text-btn-color">
                     Читать полностью
                     <svg
                       className="h-4 w-4 transition-transform group-hover:translate-x-1"
@@ -231,7 +231,7 @@ export default function BlogPage() {
                     <span>{post.readTime}</span>
                   </div>
 
-                  <h3 className="mb-4 text-lg font-bold text-slate-900 transition-colors group-hover:text-rose-600 dark:text-white dark:group-hover:text-rose-400">
+                  <h3 className="mb-4 text-lg font-bold text-slate-900 transition-colors group-hover:text-btn-color dark:text-white">
                     {post.title}
                   </h3>
 
@@ -239,7 +239,7 @@ export default function BlogPage() {
                     {post.excerpt}
                   </p>
 
-                  <div className="flex items-center gap-2 text-sm font-medium text-rose-600 dark:text-rose-400">
+                  <div className="flex items-center gap-2 text-sm font-medium text-btn-color">
                     Читать
                     <svg
                       className="h-4 w-4 transition-transform group-hover:translate-x-1"
@@ -261,7 +261,7 @@ export default function BlogPage() {
           </div>
 
           {/* Bottom CTA */}
-          <div className="mt-20 mb-8 overflow-hidden rounded-3xl bg-gradient-to-br from-slate-900 via-slate-800 to-rose-950 p-10 text-center shadow-2xl sm:p-14">
+          <div className="mt-20 mb-8 overflow-hidden rounded-3xl bg-gradient-to-br from-slate-900 via-slate-800 to-blue-950 p-10 text-center shadow-2xl sm:p-14">
             <h3 className="text-2xl font-bold text-white">
               Хотите работать с нами?
             </h3>
@@ -271,7 +271,7 @@ export default function BlogPage() {
             <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
               <Link
                 href="/careers"
-                className="inline-flex h-12 items-center rounded-full bg-rose-600 px-8 font-semibold text-white transition hover:bg-rose-500"
+                className="inline-flex h-12 items-center rounded-full bg-btn-color px-8 font-semibold text-primary-foreground transition hover:opacity-90"
               >
                 Открытые вакансии
               </Link>

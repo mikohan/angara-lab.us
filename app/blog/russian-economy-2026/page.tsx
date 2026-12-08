@@ -11,7 +11,7 @@ export default function RussianEconomyReport() {
         <article className="prose prose-lg prose-slate dark:prose-invert mt-20 max-w-none">
           {/* Title */}
           <header className="mb-16 text-center">
-            <p className="mb-4 text-sm font-semibold tracking-widest text-rose-600 uppercase">
+            <p className="mb-4 text-sm font-semibold tracking-widest text-btn-color uppercase">
               Экспертный отчёт · Июль 2026
             </p>
             <h1 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-white">
@@ -20,7 +20,7 @@ export default function RussianEconomyReport() {
             <p className="mt-4 text-lg text-slate-600 dark:text-slate-300">
               Глубокий анализ и честный прогноз до конца 2026 года
             </p>
-            <div className="mx-auto mt-6 h-1 w-24 rounded-full bg-rose-600" />
+            <div className="mx-auto mt-6 h-1 w-24 rounded-full bg-btn-color" />
           </header>
 
           {/* Intro Image */}
@@ -43,7 +43,7 @@ export default function RussianEconomyReport() {
           {/* Section 1 */}
           <section className="mb-16">
             <h2 className="mb-6 flex items-center gap-4 text-2xl font-bold text-slate-900 dark:text-white">
-              <span className="flex h-8 w-8 items-center justify-center rounded-full bg-rose-600 text-sm text-white">
+              <span className="flex h-8 w-8 items-center justify-center rounded-full bg-btn-color text-sm text-primary-foreground">
                 1
               </span>
               Введение и контекст видео
@@ -71,7 +71,7 @@ export default function RussianEconomyReport() {
                 "Топливный кризис → угроза продовольственных перебоев осенью и региональной напряжённости",
               ].map((item, i) => (
                 <li key={i} className="flex gap-4">
-                  <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-rose-500" />
+                  <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-btn-color" />
                   <span className="text-slate-700 dark:text-slate-300">
                     {item}
                   </span>
@@ -83,7 +83,7 @@ export default function RussianEconomyReport() {
           {/* Section 2 */}
           <section className="mb-16">
             <h2 className="mb-8 flex items-center gap-4 text-2xl font-bold text-slate-900 dark:text-white">
-              <span className="flex h-8 w-8 items-center justify-center rounded-full bg-rose-600 text-sm text-white">
+              <span className="flex h-8 w-8 items-center justify-center rounded-full bg-btn-color text-sm text-primary-foreground">
                 2
               </span>
               Текущее макроэкономическое состояние
@@ -152,9 +152,9 @@ export default function RussianEconomyReport() {
               {/* Budget Card */}
               <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-700 dark:bg-slate-800">
                 <div className="mb-4 flex items-center gap-2">
-                  <div className="rounded-lg bg-rose-100 p-2 dark:bg-rose-900/40">
+                  <div className="rounded-lg bg-violet-100 p-2 dark:bg-violet-900/40">
                     <svg
-                      className="h-6 w-6 text-rose-600"
+                      className="h-6 w-6 text-btn-color"
                       fill="none"
                       viewBox="0 0 24 24"
                       stroke="currentColor"
@@ -249,7 +249,7 @@ export default function RussianEconomyReport() {
           {/* Section 3 */}
           <section className="mb-16">
             <h2 className="mb-6 flex items-center gap-4 text-2xl font-bold text-slate-900 dark:text-white">
-              <span className="flex h-8 w-8 items-center justify-center rounded-full bg-rose-600 text-sm text-white">
+              <span className="flex h-8 w-8 items-center justify-center rounded-full bg-btn-color text-sm text-primary-foreground">
                 3
               </span>
               Ключевые риски
@@ -295,7 +295,7 @@ export default function RussianEconomyReport() {
           {/* Section 4 - Forecast */}
           <section className="mb-16">
             <h2 className="mb-8 flex items-center gap-4 text-2xl font-bold text-slate-900 dark:text-white">
-              <span className="flex h-8 w-8 items-center justify-center rounded-full bg-rose-600 text-sm text-white">
+              <span className="flex h-8 w-8 items-center justify-center rounded-full bg-btn-color text-sm text-primary-foreground">
                 4
               </span>
               Прогноз до конца 2026 года
@@ -361,7 +361,7 @@ export default function RussianEconomyReport() {
           {/* Conclusions */}
           <section className="mb-12">
             <h2 className="mb-6 flex items-center gap-4 text-2xl font-bold text-slate-900 dark:text-white">
-              <span className="flex h-8 w-8 items-center justify-center rounded-full bg-rose-600 text-sm text-white">
+              <span className="flex h-8 w-8 items-center justify-center rounded-full bg-btn-color text-sm text-primary-foreground">
                 5
               </span>
               Выводы

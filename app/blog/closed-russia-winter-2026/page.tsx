@@ -106,7 +106,7 @@ const forecast = [
 ]
 
 const levelStyle: Record<string, string> = {
-  Высокая: "bg-rose-600 text-white",
+  Высокая: "bg-btn-color text-primary-foreground",
   Низкая: "bg-slate-500 text-white",
 }
 
@@ -119,7 +119,7 @@ function SectionTitle({
 }) {
   return (
     <h2 className="mb-6 flex items-center gap-4 text-2xl font-bold text-slate-900 dark:text-white">
-      <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-rose-600 text-sm text-white">
+      <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-btn-color text-sm text-primary-foreground">
         {n}
       </span>
       {children}
@@ -157,7 +157,7 @@ export default function ClosedRussiaWinter2026() {
         <article className="mt-20">
           {/* Title */}
           <header className="mb-12 text-center">
-            <p className="mb-4 text-sm font-semibold tracking-widest text-rose-600 uppercase">
+            <p className="mb-4 text-sm font-semibold tracking-widest text-btn-color uppercase">
               Аналитика · Ноябрь 2026
             </p>
             <h1 className="text-4xl font-bold tracking-tight text-slate-900 lg:text-display-sm dark:text-white">
@@ -167,7 +167,7 @@ export default function ClosedRussiaWinter2026() {
               Августовский прогноз о «закрытии страны» против реальности ноября:
               что происходит на самом деле и чего ждать этой зимой
             </p>
-            <div className="mx-auto mt-6 h-1 w-24 rounded-full bg-rose-600" />
+            <div className="mx-auto mt-6 h-1 w-24 rounded-full bg-btn-color" />
           </header>
 
           {/* Hero image */}
@@ -209,7 +209,7 @@ export default function ClosedRussiaWinter2026() {
                 key={k.value}
                 className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-700 dark:bg-slate-800"
               >
-                <p className="text-4xl font-bold tracking-tight text-rose-600">
+                <p className="text-4xl font-bold tracking-tight text-btn-color">
                   {k.value}
                 </p>
                 <p className="mt-2 text-slate-700 dark:text-slate-200">
@@ -300,7 +300,7 @@ export default function ClosedRussiaWinter2026() {
               безвозвратных потерь России превышают 700 тысяч убитых, а
               ежемесячные потери по-прежнему исчисляются десятками тысяч.
             </p>
-            <blockquote className="my-8 border-l-4 border-rose-600 pl-6 text-xl font-medium text-slate-900 dark:text-white">
+            <blockquote className="my-8 border-l-4 border-btn-color pl-6 text-xl font-medium text-slate-900 dark:text-white">
               Россия не запечатала себя как крепость. Она шаг за шагом сокращает
               свободу передвижения и доступ к информации для огромной части
               мужчин, сохраняя видимость добровольной службы.
@@ -454,7 +454,7 @@ export default function ClosedRussiaWinter2026() {
           </section>
 
           {/* Conclusion */}
-          <section className="mb-16 rounded-2xl bg-gradient-to-br from-slate-900 via-slate-800 to-rose-950 p-8 text-white sm:p-12">
+          <section className="mb-16 rounded-2xl bg-gradient-to-br from-slate-900 via-slate-800 to-blue-950 p-8 text-white sm:p-12">
             <h2 className="text-2xl font-bold">Итог</h2>
             <p className="mt-4 text-lg text-slate-200">
               Августовские прогнозы уловили реальную динамику — нехватку людей,
@@ -472,7 +472,7 @@ export default function ClosedRussiaWinter2026() {
 
           <Link
             href="/blog"
-            className="inline-flex items-center gap-2 font-semibold text-rose-600 hover:text-rose-500"
+            className="inline-flex items-center gap-2 font-semibold text-btn-color hover:opacity-80"
           >
             ← Все статьи
           </Link>

@@ -144,7 +144,7 @@ function SectionTitle({
 }) {
   return (
     <h2 className="mb-6 flex items-center gap-4 text-2xl font-bold text-slate-900 dark:text-white">
-      <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-rose-600 text-sm text-white">
+      <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-btn-color text-sm text-primary-foreground">
         {n}
       </span>
       {children}
@@ -217,7 +217,7 @@ export default function AiJobsMarketingVideo() {
         <article className="mt-20">
           {/* Title */}
           <header className="mb-12 text-center">
-            <p className="mb-4 text-sm font-semibold tracking-widest text-rose-600 uppercase">
+            <p className="mb-4 text-sm font-semibold tracking-widest text-btn-color uppercase">
               Аналитика · Декабрь 2026
             </p>
             <h1 className="text-4xl font-bold tracking-tight text-slate-900 lg:text-display-sm dark:text-white">
@@ -228,7 +228,7 @@ export default function AiJobsMarketingVideo() {
               и где спрос растёт. Разбор по свежим данным WEF, Anthropic,
               Gartner и Upwork
             </p>
-            <div className="mx-auto mt-6 h-1 w-24 rounded-full bg-rose-600" />
+            <div className="mx-auto mt-6 h-1 w-24 rounded-full bg-btn-color" />
           </header>
 
           {/* Hero image */}
@@ -269,7 +269,7 @@ export default function AiJobsMarketingVideo() {
                 key={k.value}
                 className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-700 dark:bg-slate-800"
               >
-                <p className="text-4xl font-bold tracking-tight text-rose-600">
+                <p className="text-4xl font-bold tracking-tight text-btn-color">
                   {k.value}
                 </p>
                 <p className="mt-2 text-slate-700 dark:text-slate-200">
@@ -302,7 +302,7 @@ export default function AiJobsMarketingVideo() {
               к 2030 году сильные маркетинговые команды уберут «нижние ступени»
               карьерной лестницы целиком.
             </p>
-            <blockquote className="my-8 border-l-4 border-rose-600 pl-6 text-xl font-medium text-slate-900 dark:text-white">
+            <blockquote className="my-8 border-l-4 border-btn-color pl-6 text-xl font-medium text-slate-900 dark:text-white">
               Первыми уходят задачи, которые можно описать инструкцией. Чем
               точнее работа укладывается в шаблон, тем быстрее её заберёт ИИ.
             </blockquote>
@@ -503,7 +503,7 @@ export default function AiJobsMarketingVideo() {
           </section>
 
           {/* Conclusion */}
-          <section className="mb-16 rounded-2xl bg-gradient-to-br from-slate-900 via-slate-800 to-rose-950 p-8 text-white sm:p-12">
+          <section className="mb-16 rounded-2xl bg-gradient-to-br from-slate-900 via-slate-800 to-blue-950 p-8 text-white sm:p-12">
             <h2 className="text-2xl font-bold">Итог</h2>
             <p className="mt-4 text-lg text-slate-200">
               ИИ забирает задачи раньше, чем должности. Первыми уходят шаблонные
@@ -529,7 +529,7 @@ export default function AiJobsMarketingVideo() {
                     href={s.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-rose-600 hover:text-rose-500"
+                    className="text-btn-color hover:opacity-80"
                   >
                     {s.name}
                   </a>
@@ -540,7 +540,7 @@ export default function AiJobsMarketingVideo() {
 
           <Link
             href="/blog"
-            className="inline-flex items-center gap-2 font-semibold text-rose-600 hover:text-rose-500"
+            className="inline-flex items-center gap-2 font-semibold text-btn-color hover:opacity-80"
           >
             ← Все статьи
           </Link>
