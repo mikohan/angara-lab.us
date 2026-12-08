@@ -4,6 +4,18 @@ import Link from "next/link"
 
 const posts = [
   {
+    slug: "us-customer-advertising",
+    title: "Реклама для американца: что цепляет клиента из США",
+    excerpt:
+      "Как американский клиент выбирает, кому позвонить: отзывы, прозрачная цена, скорость ответа и доказательства. Разбор на цифрах и пример рекламы с пояснениями.",
+    category: "Маркетинг в США",
+    date: "8 декабря 2026",
+    readTime: "10 мин",
+    image:
+      "https://images.unsplash.com/photo-1631238426783-0fa98b5fb3be?q=80&w=2070&auto=format&fit=crop",
+    featured: true,
+  },
+  {
     slug: "ai-jobs-marketing-video",
     title: "Без работы из-за ИИ: кто в зоне риска в маркетинге, видео и контенте",
     excerpt:
@@ -13,7 +25,7 @@ const posts = [
     readTime: "9 мин",
     image:
       "https://images.unsplash.com/photo-1644165918597-f182dc5e43f8?q=80&w=2070&auto=format&fit=crop",
-    featured: true,
+    featured: false,
   },
   {
     slug: "closed-russia-winter-2026",
