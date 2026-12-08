@@ -4,6 +4,18 @@ import Link from "next/link"
 
 const posts = [
   {
+    slug: "ai-jobs-marketing-video",
+    title: "Кого ИИ заменит первым: маркетинг, видео и контент",
+    excerpt:
+      "Какие профессии в маркетинге, видео- и контент-производстве ИИ забирает уже сейчас, какие на очереди и кто выигрывает. Разбор по данным WEF, Anthropic, Gartner и Upwork.",
+    category: "Технологии",
+    date: "8 декабря 2026",
+    readTime: "9 мин",
+    image:
+      "https://images.unsplash.com/photo-1644165918597-f182dc5e43f8?q=80&w=2070&auto=format&fit=crop",
+    featured: true,
+  },
+  {
     slug: "closed-russia-winter-2026",
     title: "Закрытая Россия: зима мобилизации и пустых заправок",
     excerpt:
@@ -13,7 +25,7 @@ const posts = [
     readTime: "8 мин",
     image:
       "https://images.unsplash.com/photo-1547448415-e9f5b28e570d?q=80&w=2070&auto=format&fit=crop",
-    featured: true,
+    featured: false,
   },
   {
     slug: "russian-economy-2026",
