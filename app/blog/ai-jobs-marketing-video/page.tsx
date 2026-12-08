@@ -4,9 +4,9 @@ import Link from "next/link"
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
-  title: "Кого ИИ заменит первым: маркетинг, видео и контент",
+  title: "Без работы из-за ИИ: кто в зоне риска в маркетинге, видео и контенте",
   description:
-    "Какие профессии в маркетинге, видео- и контент-производстве ИИ забирает уже сейчас, какие на очереди и кто выигрывает. Разбор по данным WEF, Anthropic, Gartner и Upwork.",
+    "Кто рискует потерять работу из-за ИИ, кому будет всё сложнее её найти и где спрос растёт. Маркетинг, видео и контент по данным WEF, Anthropic, Gartner и Upwork.",
 }
 
 const img = (id: string, w = 2070) =>
@@ -221,11 +221,12 @@ export default function AiJobsMarketingVideo() {
               Аналитика · Декабрь 2026
             </p>
             <h1 className="text-4xl font-bold tracking-tight text-slate-900 lg:text-display-sm dark:text-white">
-              Кого ИИ заменит первым: маркетинг, видео и контент
+              Без работы из-за ИИ: кто в зоне риска в маркетинге, видео и контенте
             </h1>
             <p className="mx-auto mt-6 max-w-2xl text-lg text-slate-600 dark:text-slate-300">
-              Какие профессии уже уходят, какие меняются и кто выигрывает.
-              Разбор по свежим данным WEF, Anthropic, Gartner и Upwork
+              Кто рискует потерять работу, кому будет всё сложнее её найти
+              и где спрос растёт. Разбор по свежим данным WEF, Anthropic,
+              Gartner и Upwork
             </p>
             <div className="mx-auto mt-6 h-1 w-24 rounded-full bg-rose-600" />
           </header>
